@@ -36,8 +36,26 @@ int main()
 
     fclose(file);
 
-    printf("\nStudent records saved successfully!\n");
+    printf("\nAll 3 records successfully written to 'class_records.txt'!\n\n");
+
+    file = fopen("class_records.txt", "r");
+
+    if (file == NULL)
+    {
+        printf("Error opening file for reading!\n");
+        return 1;
+    }
+
+    printf("--- Reading Records from class_records.txt ---\n");
+
+    char buffer[150];
+
+    while (fgets(buffer, sizeof(buffer), file) != NULL)
+    {
+        printf("%s", buffer);
+    }
+
+    fclose(file);
 
     return 0;
 }
-
