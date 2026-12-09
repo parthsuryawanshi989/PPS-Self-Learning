@@ -3,11 +3,11 @@
 PPS Self-Learning Assignment
 
 ## Student Details
--Name : Parth Suryawanshi
--Roll number : 12
--course : programing through problem solving
--Department : CSE
--Academic Year : 2026-27
+- Name : Parth Suryawanshi
+- Roll number : 12
+- course : programing through problem solving
+- Department : CSE
+- Academic Year : 2026-27
 
 ## programs
 - assingment1_a.c - syntax error correction
